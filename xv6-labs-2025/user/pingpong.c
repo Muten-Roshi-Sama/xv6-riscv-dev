@@ -1,8 +1,9 @@
+// pingpong.c
 #include "kernel/types.h"
 #include "kernel/stat.h"
 #include "user/user.h"
 
-int
+int 
 main(int argc, char *argv[])
 {
     int p1[2];  // parent -> child

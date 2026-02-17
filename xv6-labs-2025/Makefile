@@ -196,8 +196,9 @@ UPROGS=\
 	$U/_forphan\
 	$U/_dorphan\
 	$U/_sleep\
-	$U/_pipeTest\
 	$U/_pingpong\
+	$U/_pipeTest\
+	
 	
 
 
